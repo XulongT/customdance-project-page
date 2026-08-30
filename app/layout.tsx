@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     { name: "Xulong Tang" },
     { name: "Kaixing Yang" },
     { name: "Xiaohu Guo" },
-    { name: "Prabhakaran Balakrishnan" },
+    { name: "Balakrishnan Prabhakaran" },
     { name: "Rawan Alghofaili" },
   ],
   icons: {
