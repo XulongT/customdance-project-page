@@ -289,18 +289,13 @@ export default function Home() {
           <h2>Demo Video</h2>
         </div>
         <figure className="video-frame">
-          <video
-            controls
-            playsInline
-            preload="metadata"
-            poster="assets/media/customdance_demo_video-poster.jpg"
-          >
-            <source
-              src="assets/media/customdance_demo_video.mp4"
-              type="video/mp4"
-            />
-            Your browser does not support HTML video.
-          </video>
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/AvwhaMOGJe8"
+            title="CustomDance demo video"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+          />
         </figure>
       </section>
 

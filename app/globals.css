@@ -333,10 +333,16 @@ h2 {
   box-shadow: var(--shadow);
 }
 
-.video-frame video {
+.video-frame video,
+.video-frame iframe {
   width: 100%;
   aspect-ratio: 16 / 9;
   background: #000;
+}
+
+.video-frame iframe {
+  display: block;
+  border: 0;
 }
 
 .method-panel {

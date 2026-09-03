@@ -58,8 +58,9 @@ test("renders the CustomDance project page", async () => {
   );
   assert.match(html, /Overview Video/);
   assert.match(html, /<h2>Demo Video<\/h2>/);
-  assert.match(html, /customdance_demo_video\.mp4/);
-  assert.match(html, /customdance_demo_video-poster\.jpg/);
+  assert.match(html, /youtube-nocookie\.com\/embed\/AvwhaMOGJe8/);
+  assert.match(html, /title="CustomDance demo video"/);
+  assert.doesNotMatch(html, /customdance_demo_video\.mp4/);
   assert.match(html, /CustomDance Framework/);
   assert.match(html, /User Workflow/);
   assert.match(html, /workflow-motif-planning\.mp4/);
