@@ -48,7 +48,9 @@ test("renders the CustomDance project page", async () => {
   assert.match(html, /aria-label="Project resources"/);
   assert.match(html, />Paper<\/a>/);
   assert.match(html, />Video<\/a>/);
-  assert.match(html, /aria-disabled="true">Code<\/span>/);
+  assert.match(html, /https:\/\/github\.com\/XulongT\/Custom-Dance/);
+  assert.match(html, />Code<\/a>/);
+  assert.doesNotMatch(html, /aria-disabled="true">Code/);
   assert.match(html, /href="#method">Method<\/a>/);
   assert.match(html, /href="#results">Results<\/a>/);
   assert.match(html, />Abstract</);

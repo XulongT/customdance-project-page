@@ -3,6 +3,7 @@ import { BibtexBlock } from "./BibtexBlock";
 export const dynamic = "force-static";
 
 const paperPdfUrl = "https://arxiv.org/pdf/2608.06722";
+const codeRepositoryUrl = "https://github.com/XulongT/Custom-Dance";
 const canonicalUrl = "https://xulongt.github.io/customdance-project-page/";
 const paperTitle =
   "CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control";
@@ -64,6 +65,11 @@ const scholarlyArticleSchema = {
     "@type": "Person",
     name: author.name,
   })),
+  hasPart: {
+    "@type": "SoftwareSourceCode",
+    name: "CustomDance source code",
+    codeRepository: codeRepositoryUrl,
+  },
   identifier: {
     "@type": "PropertyValue",
     propertyID: "arXiv",
@@ -145,9 +151,14 @@ export default function Home() {
             <a className="button" href="#video">
               Video
             </a>
-            <span className="button" aria-disabled="true">
+            <a
+              className="button"
+              href={codeRepositoryUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
               Code
-            </span>
+            </a>
           </div>
         </section>
       </header>
