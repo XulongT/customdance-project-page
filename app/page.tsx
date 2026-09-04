@@ -3,7 +3,7 @@ import { BibtexBlock } from "./BibtexBlock";
 export const dynamic = "force-static";
 
 const paperPdfUrl = "https://arxiv.org/pdf/2608.06722";
-const codeRepositoryUrl = "https://github.com/XulongT/Custom-Dance";
+const codeRepositoryUrl = "https://github.com/XulongT/CustomDance";
 const canonicalUrl = "https://xulongt.github.io/customdance-project-page/";
 const paperTitle =
   "CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control";
