@@ -2,7 +2,7 @@ import { BibtexBlock } from "./BibtexBlock";
 
 export const dynamic = "force-static";
 
-const paperPdfUrl = "https://arxiv.org/pdf/2608.06722";
+const paperPdfUrl = "https://dl.acm.org/doi/epdf/10.1145/3829340.3842188";
 const codeRepositoryUrl = "https://github.com/XulongT/CustomDance";
 const canonicalUrl = "https://xulongt.github.io/customdance-project-page/";
 const paperTitle =

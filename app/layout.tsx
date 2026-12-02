@@ -4,7 +4,7 @@ import "./globals.css";
 const isGitHubPagesBuild = process.env.GITHUB_PAGES === "true";
 const assetBase = isGitHubPagesBuild ? "/customdance-project-page" : "";
 const canonicalUrl = "https://xulongt.github.io/customdance-project-page/";
-const paperPdfUrl = "https://arxiv.org/pdf/2608.06722";
+const paperPdfUrl = "https://dl.acm.org/doi/epdf/10.1145/3829340.3842188";
 const paperTitle =
   "CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control";
 
