@@ -1,4 +1,5 @@
 import { BibtexBlock } from "./BibtexBlock";
+import { ThemeSwitch } from "./ThemeSwitch";
 
 export const dynamic = "force-static";
 
@@ -9,11 +10,17 @@ const paperTitle =
   "CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control";
 
 const authors = [
-  { name: "Xulong Tang", affiliation: "1" },
-  { name: "Kaixing Yang", affiliation: "3" },
+  { name: "Xulong Tang", affiliation: "1", roles: "*" },
+  { name: "Kaixing Yang", affiliation: "3", roles: "*,†" },
   { name: "Xiaohu Guo", affiliation: "1" },
   { name: "Balakrishnan Prabhakaran", affiliation: "2" },
   { name: "Rawan Alghofaili", affiliation: "1" },
+];
+
+const affiliations = [
+  { id: "1", name: "The University of Texas at Dallas", logo: "utd-slide.png", width: 419, height: 75 },
+  { id: "2", name: "University at Albany", logo: "ualbany-slide.png", width: 1105, height: 195 },
+  { id: "3", name: "Tencent", logo: "tencent-slide.png", width: 1250, height: 236 },
 ];
 
 const methodStages = [
@@ -101,6 +108,7 @@ export default function Home() {
             <a href="#results">Results</a>
             <a href="#citation">BibTeX</a>
           </div>
+          <ThemeSwitch />
         </nav>
 
         <section className="hero-title" aria-labelledby="page-title">
@@ -114,7 +122,7 @@ export default function Home() {
           <p className="venue">SIGGRAPH Asia 2026</p>
           <h1 id="page-title">CustomDance</h1>
           <p className="subtitle">
-            Customized 3D Dance Generation with Coarse-to-Fine
+            Customized 3D Dance Generation with <span>Coarse-to-Fine</span>{" "}
             Human-Centered Interactive Control
           </p>
 
@@ -122,22 +130,23 @@ export default function Home() {
             {authors.map((author) => (
               <span key={author.name}>
                 {author.name}
-                <sup>{author.affiliation}</sup>
+                <sup>{author.affiliation}{author.roles && `,${author.roles}`}</sup>
               </span>
             ))}
           </div>
 
-          <div className="affiliations">
-            <span>
-              <sup>1</sup>The University of Texas at Dallas
-            </span>
-            <span>
-              <sup>2</sup>University at Albany
-            </span>
-            <span>
-              <sup>3</sup>Malou Tech Inc.
-            </span>
-          </div>
+          <ul className="affiliations" aria-label="Institutions">
+            {affiliations.map(({ id, name, logo, width, height }) => (
+              <li key={id}>
+                <sup>{id}</sup>
+                <img src={`assets/affiliations/${logo}`} alt={name} width={width} height={height} />
+              </li>
+            ))}
+          </ul>
+          <p className="author-notes">
+            <span>* Co-first authors</span>
+            <span>† Project Leader</span>
+          </p>
 
           <div className="actions" aria-label="Project resources">
             <a

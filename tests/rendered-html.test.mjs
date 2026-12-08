@@ -37,7 +37,7 @@ test("renders the CustomDance project page", async () => {
     html,
     /<link rel="canonical" href="https:\/\/xulongt\.github\.io\/customdance-project-page\/"/i,
   );
-  assert.match(html, /https:\/\/arxiv\.org\/pdf\/2608\.06722/);
+  assert.match(html, /https:\/\/dl\.acm\.org\/doi\/epdf\/10\.1145\/3829340\.3842188/);
   assert.match(html, /application\/ld\+json/);
   assert.match(html, /ScholarlyArticle/);
   assert.match(html, /Balakrishnan Prabhakaran/);
@@ -61,7 +61,7 @@ test("renders the CustomDance project page", async () => {
   );
   assert.match(html, /Overview Video/);
   assert.match(html, /<h2>Demo Video<\/h2>/);
-  assert.match(html, /youtube-nocookie\.com\/embed\/AvwhaMOGJe8/);
+  assert.match(html, /youtube-nocookie\.com\/embed\/jlIzbu2IEjk/);
   assert.match(html, /title="CustomDance demo video"/);
   assert.doesNotMatch(html, /customdance_demo_video\.mp4/);
   assert.match(html, /CustomDance Framework/);

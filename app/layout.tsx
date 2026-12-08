@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { initializeColorTheme } from "./color-theme";
 
 const isGitHubPagesBuild = process.env.GITHUB_PAGES === "true";
 const assetBase = isGitHubPagesBuild ? "/customdance-project-page" : "";
@@ -67,8 +68,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#090b0c",
-  colorScheme: "dark light",
+  colorScheme: "light dark",
 };
 
 export default function RootLayout({
@@ -77,7 +77,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: initializeColorTheme }} />
+      </head>
       <body>{children}</body>
     </html>
   );
