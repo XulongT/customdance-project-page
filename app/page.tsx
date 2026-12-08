@@ -301,7 +301,7 @@ export default function Home() {
         </div>
         <figure className="video-frame">
           <iframe
-            src="https://www.youtube-nocookie.com/embed/AvwhaMOGJe8"
+            src="https://www.youtube-nocookie.com/embed/m2_3z46gc8U"
             title="CustomDance demo video"
             loading="lazy"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
